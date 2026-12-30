@@ -32,9 +32,9 @@ Currently pursuing **M.Tech in Computer Science at IIT Patna** and interning in 
 
 ## Tech I Use
 
-**Languages:** Python, C, C++, PHP, SQL
-**AI & Cloud:** Azure OpenAI, Azure AI Search, Semantic Kernel, Cosmos DB, RAG, multi-agent systems
-**Security:** VAPT, OWASP Top 10, threat modeling, SAST/DAST, Burp Suite, sqlmap
+**Languages:** Python, C, C++, PHP, SQL  
+**AI & Cloud:** Azure OpenAI, Azure AI Search, Semantic Kernel, Cosmos DB, RAG, multi-agent systems  
+**Security:** VAPT, OWASP Top 10, threat modeling, SAST/DAST, Burp Suite, sqlmap  
 **Backend & Tools:** FastAPI, Redis, Docker, Git, Linux
 
 ---
