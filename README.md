@@ -20,8 +20,8 @@ Currently pursuing **M.Tech in Computer Science at IIT Patna** and interning in 
 
 ## Certifications
 
-![eJPT](https://img.shields.io/badge/eJPT-eLearnSecurity-orange?style=for-the-badge)
-![CEH](https://img.shields.io/badge/CEH-EC--Council-darkred?style=for-the-badge)
+[![eJPT](https://img.shields.io/badge/eJPT-eLearnSecurity-orange?style=for-the-badge)](https://drive.google.com/file/d/1zuNGr0QLYK92-0fRBG6-8ry5A_UC4DCu/view?usp=sharing)
+[![CEH](https://img.shields.io/badge/CEH-EC--Council-darkred?style=for-the-badge)](https://drive.google.com/file/d/1q6r7HpnmJtganIyFI3JYNjye3EFkGVP2/view?usp=sharing)
 
 ## Security Platforms
 
