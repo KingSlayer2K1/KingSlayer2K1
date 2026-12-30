@@ -44,7 +44,7 @@ Currently pursuing **M.Tech in Computer Science at IIT Patna** and interning in 
 [![Portfolio](https://img.shields.io/badge/Portfolio-kingslayer2k1.github.io-00FF9C?style=for-the-badge&logo=githubpages&logoColor=black)](https://kingslayer2k1.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayush%20Dutt-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayushdutt001)
 [![Medium](https://img.shields.io/badge/Medium-Security%20Writeups-black?style=for-the-badge&logo=medium)](https://medium.com/@ayushdutt2001)
-[![Resume](https://img.shields.io/badge/Resume-View%20CV-grey?style=for-the-badge&logo=readthedocs)](https://drive.google.com/file/d/1Rfdijl2ObT6r-A3TRKtotrNi7NmaAqfl/view?usp=drive_link)
+[![Resume](https://img.shields.io/badge/Resume-View%20CV-grey?style=for-the-badge&logo=readthedocs)](https://drive.google.com/file/d/16xmtYJoPlKcpR8SOnRem0nSmXWdPi3DJ/view?usp=sharing)
 
 ---
 
