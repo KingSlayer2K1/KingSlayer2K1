@@ -1,40 +1,50 @@
 # Hi, I'm Ayush Dutt
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;M.Tech+CSE+%40+IIT+Patna;Penetration+Testing+%7C+Secure+Systems;Breaking+things+to+understand+how+to+secure+them" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=AI+Security+%7C+LLM+Security;M.Tech+CSE+%40+IIT+Patna;AI+R%26D+Intern+%40+SKF;Breaking+things+to+understand+how+to+secure+them" />
 </p>
 
-I’m a cybersecurity enthusiast who enjoys understanding how systems fail and how they can be built more securely.  
-Currently pursuing **M.Tech in Computer Science at IIT Patna**, with a strong focus on **offensive security, secure system design, and real-world vulnerability analysis**.
+I work where **AI and security meet**: building LLM-powered tools for security teams, and figuring out how those tools can be attacked and made resilient.
+Currently pursuing **M.Tech in Computer Science at IIT Patna** and interning in **SKF's AI R&D team**, with a focus on **LLM security, secure system design and offensive security**.
 
-Beyond academics, I spend a significant amount of time in **hands-on security labs, CTF challenges, and exploring system internals** to understand how attackers think and how defenders should respond.
+---
+
+## What I'm Working On
+
+- **SKF, AI R&D:** building multi-agent LLM applications for SKF's product security team, including a threat analysis and risk assessment (TARA) assistant and a Cyber Resilience Act compliance assistant with per-user access control, on Azure.
+- **RAG engineering:** latency and answer-quality work on the RAG pipeline behind SKF's customer-facing Product Assistant.
+- **ERP security hardening:** built a centralised security layer for a legacy PHP/MySQL application covering authentication, OTP-based 2FA, CSRF protection, access control, rate limiting and CSP/security headers.
+- **[Secure Distributed Task Processing System](https://github.com/KingSlayer2K1/Secure_Task_System):** an async job-execution platform (FastAPI, Redis) with rate limiting, anomaly detection and audit logging.
+
+---
+
+## Certifications
+
+![eJPT](https://img.shields.io/badge/eJPT-eLearnSecurity-orange?style=for-the-badge)
+![CEH](https://img.shields.io/badge/CEH-EC--Council-darkred?style=for-the-badge)
+
+## Security Platforms
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%204%25-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/mark2001)
+[![HackTheBox](https://img.shields.io/badge/HackTheBox-Rank%20%3C800-green?style=for-the-badge&logo=hackthebox)](https://app.hackthebox.com/users/2507105)
+
+---
+
+## Tech I Use
+
+**Languages:** Python, C, C++, PHP, SQL
+**AI & Cloud:** Azure OpenAI, Azure AI Search, Semantic Kernel, Cosmos DB, RAG, multi-agent systems
+**Security:** VAPT, OWASP Top 10, threat modeling, SAST/DAST, Burp Suite, sqlmap
+**Backend & Tools:** FastAPI, Redis, Docker, Git, Linux
 
 ---
 
 ## Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-kingslayer2k1.github.io-00FF9C?style=for-the-badge&logo=githubpages&logoColor=black)](https://kingslayer2k1.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayush%20Dutt-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayushdutt001)
-
-[![Medium](https://img.shields.io/badge/Medium-Cybersecurity%20Writeups-black?style=for-the-badge&logo=medium)](https://medium.com/@ayushdutt2001)
-
+[![Medium](https://img.shields.io/badge/Medium-Security%20Writeups-black?style=for-the-badge&logo=medium)](https://medium.com/@ayushdutt2001)
 [![Resume](https://img.shields.io/badge/Resume-View%20CV-grey?style=for-the-badge&logo=readthedocs)](https://drive.google.com/file/d/1Rfdijl2ObT6r-A3TRKtotrNi7NmaAqfl/view?usp=drive_link)
-
----
-
-## Security Platforms
-
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%204%25-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/mark2001)
-
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-Rank%20%3C800-green?style=for-the-badge&logo=hackthebox)](https://app.hackthebox.com/users/2507105)
-
----
-
-## What You'll Find Here
-- Regular Projects (Vide coding)
-- CTF write-ups and exploitation notes
-- Secure system design experiments
-- Backend and systems programming projects
-- Occasional security insights and writeups
 
 ---
 
@@ -42,4 +52,4 @@ Beyond academics, I spend a significant amount of time in **hands-on security la
 
 > “The best way to secure a system is to first understand how it breaks.”
 
-I enjoy exploring systems at a deeper level — from **network protocols and authentication flows to application security and system internals**.
+That applies to AI systems too: I'm most interested in how LLM assistants fail under prompt injection and misuse, and how to build them so they don't.
